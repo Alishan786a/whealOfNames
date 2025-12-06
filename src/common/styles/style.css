@@ -106,3 +106,15 @@ body {
     width: 100%;
   }
 }
+
+
+/* glowing shadow for ::after */
+.after-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow:
+    0 0 10px 2px #fff3,
+    0 0 10px #ffffff3d;
+}

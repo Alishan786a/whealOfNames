@@ -8,7 +8,7 @@ const Navbar = () => {
   const [showMobileMenu, setShowMobileMenu] = useState(false)
 
   return (
-    <div className='bg-[#f5f5f5] z-20 text-black '>
+    <div className='bg-[#212121] text-[#ffffff] z-20 after-glow relative'>
       {/* Main Navbar */}
       <div className='flex items-center justify-between'>
         {/* Logo Section */}
